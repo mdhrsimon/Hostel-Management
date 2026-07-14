@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamaghar Girls Hostel - Premium Student Accommodation</title>
+    <link rel="stylesheet" href="css/alternative-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-building"></i> Mamaghar Girls Hostel</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="rooms.html" class="nav-link ">Rooms</a></li>
+                <li><a href="notices.html" class="nav-link">Notices</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li id="auth-nav-item">
+                    <a href="login.html" class="nav-link login-btn" id="auth-link">Login</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-alt" id="home">
+        <div class="hero-container">
+            <div class="hero-content-alt">
+        
+                <h1 class="hero-title-alt">Welcome to Mamaghar Girls Hostel</h1>
+                <p class="hero-subtitle-alt">
+                    Comfortable. Affordable. Safe.<br>
+                    We offer a clean, secure, and community-driven environment for students and travelers.
+                </p>
+                
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-home"></i>
+                        <span>Comfortable Living</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Safe & Secure</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="btn-secondary-alt" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">Explore More</button>
+                    <button class="btn-primary-alt" onclick="window.location.href='login.html'">Book Now</button>
+                </div>
+            </div>
+            
+            <div class="hero-image-alt">
+                <div class="image-card">
+                    <img src="images/building.jpg" alt="Hostel Room">
+                   
+
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="features-alt" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Us</h2>
+                <div class="about-description">
+                    <p><b>Mamaghar Girls Hostel</b> is your trusted home away from home. Built for students and working professionals, our hostel combines comfort, safety, and a strong sense of community.</p>
+                    <p>Whether you're here for a short-term stay or looking for long-term comfort, we provide everything you need — cozy rooms, 24/7 support, and a welcoming, inclusive environment.</p>
+                </div>
+            </div>
+
+            <!-- Facilities Sub-section -->
+            <div class="facilities-subsection">
+                <h3>Facilities</h3>
+                <p>Everything you need for a comfortable stay</p>
+            </div>
+
+            <div class="features-grid-alt">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>High-Speed WiFi</h3>
+                    <p>Stay connected with blazing fast internet throughout the hostel</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Modern Kitchen</h3>
+                    <p>Fully equipped kitchen facilities for all your cooking needs</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Laundry Service</h3>
+                    <p>Convenient laundry facilities available for all residents</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Study Areas</h3>
+                    <p>Quiet study spaces designed for focused learning</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Free Parking</h3>
+                    <p>Secure parking space available for all residents</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance for any concerns or emergencies</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Outdoor Seating Area</h3>
+                    <p>Relax and socialize in our beautiful outdoor spaces</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Birthday Celebrations</h3>
+                    <p>Special arrangements for birthday parties and celebrations</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Security Surveillance</h3>
+                    <p>24/7 CCTV monitoring for enhanced safety and security</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Types Section -->
+    <section class="room-types-section" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Room Types</h2>
+                <p>Choose the perfect accommodation for your stay</p>
+            </div>
+
+            <div class="room-types-grid">
+                <div class="room-type-card" data-room="1-seater">
+                    <div class="room-type-image">
+                        <img src="images/1seater.jfif" alt="Single Room">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>1 Seater</h3>
+                        <p class="room-type-price">Rs. 12,000<span>/month</span></p>
+                        <p class="room-description">Perfect for individuals who prefer privacy and personal space</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-user"></i>
+                                <span>1 Person</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>120 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                                <li><i class="fas fa-desk"></i> Study desk</li>
+                                <li><i class="fas fa-tshirt"></i> Wardrobe</li>
+                                <li><i class="fas fa-snowflake"></i> Air conditioning</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="2-seater">
+                    <div class="room-type-image">
+                        <img src="images/2seater.jfif" alt="Shared Room">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>2 Seater</h3>
+                        <p class="room-type-price">Rs. 6,000<span>/month</span></p>
+                        <p class="room-description">Great for making friends and sharing experiences</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-users"></i>
+                                <span>2 People</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>180 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                                <li><i class="fas fa-desk"></i> Study desk</li>
+                                <li><i class="fas fa-tshirt"></i> Personal wardrobe</li>
+                                <li><i class="fas fa-snowflake"></i> Air conditioning</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="6-seater">
+                    <div class="room-type-image">
+                        <img src="images/6seater.jfif" alt="Large Dormitory">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>6 Seater</h3>
+                        <p class="room-type-price">Rs. 4,000<span>/month</span></p>
+                        <p class="room-description">Most economical option for budget-conscious students</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-users"></i>
+                                <span>6 People</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>400 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                                <li><i class="fas fa-book"></i> Study area</li>
+                                <li><i class="fas fa-lock"></i> Personal locker</li>
+                                <li><i class="fas fa-tshirt"></i> Common wardrobe</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="4-seater">
+                    <div class="room-type-image">
+                        <img src="images/4seater.jfif" alt="4 Seater Room">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>4 Seater</h3>
+                        <p class="room-type-price">Rs. 4,500<span>/month</span></p>
+                        <p class="room-description">Comfortable shared living with moderate privacy</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-users"></i>
+                                <span>4 People</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>320 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                                <li><i class="fas fa-book"></i> Study area</li>
+                                <li><i class="fas fa-lock"></i> Personal locker</li>
+                                <li><i class="fas fa-tshirt"></i> Common wardrobe</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="8-seater">
+                    <div class="room-type-image">
+                        <img src="images/8seater.jfif" alt="8 Seater Room">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>8 Seater</h3>
+                        <p class="room-type-price">Rs. 3,500<span>/month</span></p>
+                        <p class="room-description">Most affordable option for budget-conscious students</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-users"></i>
+                                <span>8 People</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>500 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                                <li><i class="fas fa-book"></i> Study area</li>
+                                <li><i class="fas fa-lock"></i> Personal locker</li>
+                                <li><i class="fas fa-tshirt"></i> Common wardrobe</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="1-seater-attached">
+                    <div class="room-type-image">
+                        <img src="images/1seater.jfif" alt="1 Seater with Attached Bathroom">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>1 Seater - Attached Bathroom</h3>
+                        <p class="room-type-price">Rs. 10,000<span>/month</span></p>
+                        <p class="room-description">Premium single room with private bathroom facilities</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-user"></i>
+                                <span>1 Person</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>150 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-bath"></i> Private bathroom</li>
+                                <li><i class="fas fa-desk"></i> Study desk</li>
+                                <li><i class="fas fa-tshirt"></i> Personal wardrobe</li>
+                                <li><i class="fas fa-snowflake"></i> Air conditioning</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="room-type-card" data-room="2-seater-attached">
+                    <div class="room-type-image">
+                        <img src="images/2seater.jfif" alt="2 Seater with Attached Bathroom">
+                    </div>
+                    <div class="room-type-content">
+                        <h3>2 Seater - Attached Bathroom</h3>
+                        <p class="room-type-price">Rs. 8,000<span>/month</span></p>
+                        <p class="room-description">Shared room with private bathroom convenience</p>
+
+                        <div class="room-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-users"></i>
+                                <span>2 People</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>200 sq ft</span>
+                            </div>
+                        </div>
+
+                        <div class="room-features">
+                            <h4>Features:</h4>
+                            <ul>
+                                <li><i class="fas fa-bath"></i> Private bathroom</li>
+                                <li><i class="fas fa-desk"></i> Study desk</li>
+                                <li><i class="fas fa-tshirt"></i> Personal wardrobe</li>
+                                <li><i class="fas fa-snowflake"></i> Air conditioning</li>
+                                <li><i class="fas fa-wifi"></i> Wi-Fi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn-book-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="rooms-alt" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gallery</h2>
+                <p>Take a look at our facilities and accommodations</p>
+            </div>
+            
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Shared Dorm">
+                        <div class="room-badge">Most Popular</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Shared Dormitory</h3>
+                        <p class="room-price">$25<span>/night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> 6-8 beds</li>
+                            <li><i class="fas fa-lock"></i> Personal lockers</li>
+                            <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                        </ul>
+                        <button class="btn-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Private Room">
+                    </div>
+                    <div class="room-content">
+                        <h3>Private Room</h3>
+                        <p class="room-price">$45<span>/night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> Single bed</li>
+                            <li><i class="fas fa-door-closed"></i> Private space</li>
+                            <li><i class="fas fa-shower"></i> Shared bathroom</li>
+                        </ul>
+                        <button class="btn-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Deluxe Suite">
+                        <div class="room-badge premium">Premium</div>
+                    </div>
+                    <div class="room-content">
+                        <h3>Deluxe Suite</h3>
+                        <p class="room-price">$75<span>/night</span></p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> Queen bed</li>
+                            <li><i class="fas fa-door-closed"></i> Private room</li>
+                            <li><i class="fas fa-bath"></i> Private bathroom</li>
+                        </ul>
+                        <button class="btn-room" onclick="redirectToLogin()">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notices Section -->
+    <section class="notices-alt" id="notices">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notices</h2>
+                <p>Important announcements and updates</p>
+            </div>
+
+            <div class="notices-grid">
+                <div class="notice-card">
+                    <div class="notice-date">
+                        <span class="day">15</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="notice-content">
+                        <h3>Holiday Schedule</h3>
+                        <p>Please note the updated visiting hours during the holiday season.</p>
+                    </div>
+                </div>
+
+                <div class="notice-card">
+                    <div class="notice-date">
+                        <span class="day">10</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="notice-content">
+                        <h3>Maintenance Notice</h3>
+                        <p>Scheduled maintenance for laundry facilities on weekends.</p>
+                    </div>
+                </div>
+
+                <div class="notice-card">
+                    <div class="notice-date">
+                        <span class="day">05</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="notice-content">
+                        <h3>New WiFi Password</h3>
+                        <p>WiFi password has been updated. Please contact reception for details.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer-alt">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-building"></i> Mamaghar Girls Hostel</h3>
+                    <p>Your premium student accommodation solution</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@mamaghargirlsHostel.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mamaghar Girls Hostel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/alternative-script.js?v=2"></script>
+    <script src="js/auth-nav.js?v=2"></script>
+</body>
+</html>

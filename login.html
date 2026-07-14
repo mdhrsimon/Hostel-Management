@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Hostel</title>
+    <link rel="stylesheet" href="css/alternative-style.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-building"></i> Mamaghar Girls Hostel</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li><a href="notices.html" class="nav-link">Notices</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link login-btn active">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Login</h1>
+            <p>Access your account</p>
+        </div>
+    </section>
+
+    <!-- Login Content -->
+    <section class="login-section">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to your account</p>
+                </div>
+
+                <!-- Login Type Tabs -->
+                <div class="login-tabs">
+                    <div class="tab-button active" data-tab="user">
+                        <i class="fas fa-user"></i>
+                        <span>User Login</span>
+                    </div>
+                    <div class="tab-button" data-tab="admin">
+                        <i class="fas fa-user-shield"></i>
+                        <span>Admin Login</span>
+                    </div>
+                </div>
+
+                <!-- User Login Form -->
+                <div class="login-form-container active" id="user-login">
+                    <div class="form-header">
+                        <i class="fas fa-user"></i>
+                        <h2>User Login</h2>
+                        <p>Sign in to access your hostel account and manage your bookings</p>
+                    </div>
+
+                    <form class="login-form" id="userLoginForm">
+                        <div class="form-group">
+                            <label for="userUsername">Username</label>
+                            <input type="text" id="userUsername" name="username" placeholder="Enter your username" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userPassword">Password</label>
+                            <div class="password-input">
+                                <input type="password" id="userPassword" name="password" placeholder="Enter your password" required>
+                                <button type="button" class="password-toggle" onclick="togglePassword('userPassword')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="login-btn">Sign In</button>
+                    </form>
+
+                    <div class="register-link">
+                        <p>Don't have an account? <a href="register.html">Register here</a></p>
+                    </div>
+                </div>
+
+                <!-- Admin Login Form -->
+                <div class="login-form-container" id="admin-login">
+                    <div class="form-header">
+                        <i class="fas fa-user-shield"></i>
+                        <h2>Admin Login</h2>
+                        <p>Administrative access to hostel management system</p>
+                    </div>
+
+                    <form class="login-form" id="adminLoginForm">
+                        <div class="form-group">
+                            <label for="adminUsername">Username</label>
+                            <input type="text" id="adminUsername" name="username" placeholder="Enter admin username" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="adminPassword">Password</label>
+                            <div class="password-input">
+                                <input type="password" id="adminPassword" name="password" placeholder="Enter admin password" required>
+                                <button type="button" class="password-toggle" onclick="togglePassword('adminPassword')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="login-btn">Sign In</button>
+                    </form>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-alt">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-building"></i> Mamaghar Girls Hostel</h3>
+                    <p>Your premium student accommodation solution</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index-alternative.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +977-1-234-5678</p>
+                    <p><i class="fas fa-envelope"></i> info@mamaghargirlsHostel.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mamaghar Girls Hostel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/alternative-script.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
